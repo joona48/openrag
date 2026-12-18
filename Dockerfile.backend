@@ -128,3 +128,5 @@ EXPOSE 8100
 
 ENTRYPOINT ["/entrypoint.sh"]
 CMD ["/app/.venv/bin/python", "src/main.py"]
+
+
